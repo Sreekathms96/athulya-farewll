@@ -1,7 +1,7 @@
 // ====== EDIT THIS FILE TO PERSONALISE THE WEBSITE ======
 window.FAREWELL = {
   name: "Athulya",             // her first name
-  from: "Your Name & the Team",// who is signing the farewell
+  from: "Sreekanth",// who is signing the farewell
   lastDay: "Your last day",    // e.g. "31 December 2026"
   nextStep: "A bright new chapter", // e.g. "her new journey at XYZ"
 
@@ -25,7 +25,7 @@ window.FAREWELL = {
   // Little notes from the team (add / remove freely)
   wishes: [
     { who: "The Team", text: "The office won't be the same without your smile." },
-    { who: "Your Friend", text: "Thank you for every laugh, every chai, every little thing." },
+    { who: "Sreekanth", text: "Thank you for every laugh, every chai, every little thing." },
     { who: "Everyone", text: "Go shine — the world is lucky to get you next." }
   ]
 };
