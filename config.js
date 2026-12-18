@@ -11,21 +11,22 @@ window.FAREWELL = {
 
   // Memory gallery (photo + caption)
   memories: [
-    { src: "photos/group1.jpg", cap: "Our little family" },
-    { src: "photos/her3.jpg",   cap: "Festive vibes" },
-    { src: "photos/group2.jpg", cap: "Onam day together" },
-    { src: "photos/her2.jpg",   cap: "That smile!" },
-    { src: "photos/her1.jpg",   cap: "Pure sunshine" },
-    { src: "photos/her4.jpg",   cap: "Our Athulya" }
+    { src: "photos/group1.jpg", cap: "the whole gang" },
+    { src: "photos/her3.jpg",   cap: "festive you" },
+    { src: "photos/group2.jpg", cap: "that Onam day" },
+    { src: "photos/her2.jpg",   cap: "this smile" },
+    { src: "photos/her1.jpg",   cap: "pure sunshine" },
+    { src: "photos/her4.jpg",   cap: "just you" }
   ],
 
   // Optional background music (put the file in /music). Leave "" for none.
   music: "music/song.mp3",
 
-  // Little notes from the team (add / remove freely)
-  wishes: [
-    { who: "The Team", text: "The office won't be the same without your smile." },
-    { who: "Sreekanth", text: "Thank you for every laugh, every chai, every little thing." },
-    { who: "Everyone", text: "Go shine — the world is lucky to get you next." }
+  // Small things you'll miss (shown on the "I'll miss you" page). Make these truly yours!
+  miss: [
+    "The little moments that were never really little.",
+    "Your laugh, from across the room, on a boring afternoon.",
+    "Just knowing you're around.",
+    "How easy it was to be myself with you."
   ]
 };

@@ -10,7 +10,7 @@ const g=document.getElementById('gallery');
 if(g)C.memories.forEach(m=>{const f=document.createElement('figure');const d=document.createElement('div');ph(d,m.src);f.appendChild(d);f.append(m.cap||'');f.onclick=()=>{const im=d.querySelector('img');if(im&&!d.classList.contains('empty')){lb.firstChild.src=im.src;lb.classList.add('on')}};g.appendChild(f)});
 const lb=document.createElement('div');lb.id='lb';lb.innerHTML='<img>';lb.onclick=()=>lb.classList.remove('on');document.body.appendChild(lb);
 const w=document.getElementById('wishes');
-if(w)C.wishes.forEach(x=>{const d=document.createElement('div');d.className='wish rv';d.innerHTML=`<i></i><b></b>`;d.firstChild.textContent='“'+x.text+'”';d.lastChild.textContent='— '+x.who;w.appendChild(d)});
+if(w)C.miss.forEach(t=>{const d=document.createElement('div');d.className='wish rv';d.textContent=t;w.appendChild(d)});
 // typewriter
 document.querySelectorAll('[data-type]').forEach(e=>{const t=e.dataset.type.replace('{name}',C.name);e.classList.add('caret');let i=0;(function s(){e.firstChild&&e.removeChild(e.firstChild);e.prepend(t.slice(0,++i));if(i<t.length)setTimeout(s,95)})()});
 // reveal on scroll
@@ -39,7 +39,7 @@ const here=location.pathname.split('/').pop()||'index.html';
 const b=document.createElement('div');b.id='bar';b.style.width='0';document.body.appendChild(b);
 setTimeout(()=>b.style.width=((Math.max(0,order.indexOf(here))+1)/order.length*100)+'%',100);
 const r=document.createElement('div');r.className='ribbon';
-const t='Thank you ✦ You are beautiful ✦ We will miss you ✦ Best wishes ✦ Friends forever ✦ ';
+const t='You mattered ✦ I will miss you ✦ Stay in touch ✦ Thank you for being you ✦ Friends, always ✦ ';
 r.innerHTML='<span>'+t.repeat(8)+'</span>';document.body.appendChild(r);
 document.querySelectorAll('[data-letters]').forEach(e=>{const s=e.textContent;e.textContent='';[...s].forEach((c,i)=>{const sp=document.createElement('span');sp.textContent=c===' '?' ':c;sp.style.animationDelay=(i*.12+.3)+'s';e.appendChild(sp)})});
 if(document.body.dataset.confetti!==undefined){
